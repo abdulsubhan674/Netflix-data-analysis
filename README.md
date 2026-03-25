@@ -16,11 +16,7 @@ This project demonstrates fundamental data analysis skills including data cleani
 Technologies Used:
 
 - Python
--
--  Pandas
--
+- Pandas
 - NumPy
--
 - Matplotlib
--
 - Seaborn
